@@ -1,0 +1,5 @@
+# GripXtra robots.txt: all search engines and AI answer engines may crawl.
+User-agent: *
+Allow: /
+
+Sitemap: https://gripxtra.com/sitemap.xml

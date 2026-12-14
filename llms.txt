@@ -1,0 +1,17 @@
+# GripXtra
+
+> GripXtra is a shoe grip (traction) spray for the rubber outsoles of indoor sports shoes, made for table tennis and also used for badminton, volleyball, basketball, squash and pickleball. Developed in Canada by Joaquin Lopez, a certified chemical engineer and indoor sports player.
+
+## Key facts
+- Product: GripXtra Shoe Grip Spray, a traction treatment for rubber shoe outsoles (not a shoe cleaner).
+- Price: $27.50 USD (regular $39.50 USD) or $39.50 CAD (regular $56.50 CAD), currently 30% off.
+- Shipping: free to the United States and Canada.
+- Buy: https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m (secure Stripe checkout).
+- How to use: spray the full rubber outsole from 10 to 15 cm, wait about 10 seconds, then step and twist on the floor before playing.
+- Dries in seconds, leaves no sticky residue, and does not damage shoes.
+- Not recommended for foam or EVA outsoles.
+- Contact: hello@gripxtra.com
+- Instagram: https://www.instagram.com/gripxtra/
+
+## Pages
+- [Home](https://gripxtra.com/): product overview, how it works, how to use, founder story, pricing and FAQ.
