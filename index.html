@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GripXtra | Better Grip. Better Footwork.</title>
-<meta name="description" content="GripXtra is a sports traction spray for table tennis, badminton, basketball, volleyball and indoor court athletes. Better grip. Better footwork.">
+<meta name="description" content="GripXtra is a sports traction spray for table tennis, badminton, basketball, volleyball and indoor court athletes. Better grip. Better footwork. Free shipping in the US and Canada.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -252,14 +252,107 @@ footer{background:#02141A;padding:4.5rem 0 2rem;border-top:1px solid rgba(255,25
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<style id="light-theme">
+/* ============ LIGHT THEME ============ */
+:root{--teal:#0A8F86;--teal-d:#067069;--paper:#FFFFFF;--alt:#F3F8F7;--tint:#E8F7F5;--tint-line:#C9E9E5;--t-ink:#0B2229;--t-soft:#51666B;--line:#E1E9EA;--shadow-sm:0 1px 2px rgba(4,28,34,.06);--shadow-md:0 10px 28px rgba(4,28,34,.08)}
+body{background:var(--paper);color:var(--t-ink)}
+.eyebrow{color:var(--teal)}
+/* nav + announcement stay dark so the logo is unchanged */
+.announce{background:var(--ink);color:#fff}
+.announce span:nth-child(even){color:var(--cyan)}
+nav{background:var(--ink);color:#fff}
+.btn-primary{box-shadow:none}
+.btn-primary:hover{transform:none;box-shadow:none;background:#5CFFF1}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--navy)}
+.btn-ghost{border-color:var(--line);color:var(--t-ink);background:#fff}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+.nav-actions{display:flex;gap:.7rem;align-items:center}
+.nav-contact{font-weight:500;font-size:.9rem;opacity:.8}
+.nav-contact:hover{opacity:1;color:var(--cyan)}
+/* hero */
+.hero{background:linear-gradient(180deg,#F1FBF9,#FFFFFF);color:var(--t-ink)}
+.hero::before{display:none}
+.hero h1 .cy{color:var(--teal)}
+.hero h1 .outline{color:var(--t-ink);-webkit-text-stroke:0}
+.hero p.lead{color:var(--t-soft)}
+.hero-stats div strong{color:var(--teal)}
+.hero-stats div span{color:var(--t-soft)}
+.hero-visual .ring{border-color:rgba(10,143,134,.25)}
+.hero-visual .ring.r2{border-color:rgba(4,28,34,.06)}
+.hero-visual img{box-shadow:0 24px 60px -24px rgba(4,28,34,.35)}
+.badge{border:1px solid var(--line);box-shadow:var(--shadow-md)}
+.ship-note{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font-weight:600;font-size:.92rem;color:var(--t-ink);background:var(--tint);border:1px solid var(--tint-line);padding:.5rem .9rem;border-radius:100px}
+.ship-note svg{flex:0 0 auto}
+/* sports strip */
+.sports-strip{background:var(--alt);border-block:1px solid var(--line)}
+.sports-strip span{color:var(--t-soft)}
+.sports-strip span.s{color:var(--teal)}
+/* sections */
+.sec-head p{color:var(--t-soft)}
+.card{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.card li{color:var(--t-soft)}
+.card.good{background:var(--tint);border-color:var(--tint-line)}
+.card.good h3{color:var(--teal)}
+.card.good li::before{background:var(--teal)}
+.science{background:var(--alt)}
+.pillar{background:#fff;border-color:var(--line);box-shadow:var(--shadow-sm)}
+.pillar:hover{transform:none;border-color:var(--teal)}
+.pillar p{color:var(--t-soft)}
+.benefit{background:var(--tint);border-color:var(--tint-line)}
+.benefit:hover{background:var(--tint);border-color:var(--teal);transform:none}
+.benefit .ico{background:#fff;border:1px solid var(--tint-line)}
+.benefit .ico svg{stroke:var(--teal)}
+.benefit p{color:var(--t-soft)}
+.howto{background:var(--alt);color:var(--t-ink)}
+.howto .eyebrow{color:var(--teal)}
+.howto .sec-head p{color:var(--t-soft)}
+.step{background:#fff;color:var(--t-ink);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.step .big{color:rgba(10,143,134,.10)}
+.step .tag{color:var(--teal)}
+.step p{color:var(--t-soft)}
+.tip{background:#fff;border:1px dashed var(--tint-line)}
+.founder{background:var(--paper)}
+.founder p{color:var(--t-soft)}
+.creds span{border-color:var(--tint-line);color:var(--teal);background:var(--tint)}
+/* buy band */
+.buy{padding:4.5rem 0}
+.buy-card{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;background:var(--ink);color:#fff;border-radius:28px;padding:3rem 3.2rem}
+.buy-card h2{font-size:clamp(2rem,4vw,3rem);font-weight:900;text-transform:uppercase;font-style:italic;margin:.6rem 0 .8rem}
+.buy-card h2 .cy{color:var(--cyan)}
+.buy-card p{color:rgba(255,255,255,.72)}
+.buy-card .eyebrow{color:var(--cyan)}
+.buy-side{display:grid;gap:.9rem;justify-items:start}
+.buy-perks{list-style:none;display:grid;gap:.55rem;color:rgba(255,255,255,.85);font-size:.95rem}
+.buy-perks li{display:flex;gap:.6rem;align-items:center}
+.buy-perks li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cyan);flex:0 0 auto}
+/* faq */
+.faq details{border-bottom-color:var(--line)}
+.faq summary::after{color:var(--teal)}
+.faq details p{color:var(--t-soft)}
+@media (max-width:980px){
+  nav .btn{display:inline-flex}
+  nav .btn.nav-buy{padding:.65rem 1.1rem;font-size:.78rem}
+  .nav-contact{display:none}
+  .buy-card{grid-template-columns:1fr;padding:2.4rem 1.8rem}
+}
+.foot-compact{padding:1.6rem 0}
+.foot-compact .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.foot-compact .logo{font-size:1.3rem}
+.foot-copy{font-size:.85rem;color:rgba(255,255,255,.55)}
+.foot-ig{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:.2s}
+.foot-ig:hover{background:var(--cyan);border-color:var(--cyan)}
+.foot-ig:hover svg{stroke:var(--ink)}
+@media (max-width:640px){.foot-compact .wrap{flex-direction:column;text-align:center}}
+</style>
 </head>
 <body>
 
 <!-- Announcement bar -->
 <div class="announce" aria-label="Announcements">
   <div class="track">
-    <span>Made in Canada with love</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
-    <span>Made in Canada with love</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
+    <span>Free shipping in the US and Canada</span><span>★</span><span>Made in Canada with love</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
+    <span>Free shipping in the US and Canada</span><span>★</span><span>Made in Canada with love</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
   </div>
 </div>
 
@@ -273,7 +366,7 @@ footer{background:#02141A;padding:4.5rem 0 2rem;border-top:1px solid rgba(255,25
       <a href="#story">Our Story</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="mailto:hello@gripxtra.com" class="btn btn-primary">Contact Us</a>
+    <div class="nav-actions"><a href="mailto:hello@gripxtra.com" class="nav-contact">Contact</a><a href="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m" class="btn btn-primary nav-buy" target="_blank" rel="noopener">Buy Now</a></div>
     <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
   </div>
 </nav>
@@ -286,9 +379,10 @@ footer{background:#02141A;padding:4.5rem 0 2rem;border-top:1px solid rgba(255,25
       <h1>Own <span class="cy">Every</span><br><span class="outline">Move.</span></h1>
       <p class="lead">GripXtra is a performance traction spray that restores the bond between your rubber soles and indoor sports flooring, so you can attack every ball, change direction fast, and move with total confidence.</p>
       <div class="hero-ctas">
-        <a href="#science" class="btn btn-primary">Discover GripXtra →</a>
+        <a href="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m" class="btn btn-dark" target="_blank" rel="noopener">Buy Now →</a>
         <a href="#how" class="btn btn-ghost">See How It Works</a>
       </div>
+      <div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8F86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Free shipping in the US and Canada</div>
       <div class="hero-stats">
         <div><strong>3 Steps</strong><span>Spray. Wait. Play.</span></div>
         <div><strong>Seconds</strong><span>Fast drying</span></div>
@@ -414,6 +508,27 @@ footer{background:#02141A;padding:4.5rem 0 2rem;border-top:1px solid rgba(255,25
 </section>
 
 
+<!-- Buy -->
+<section class="buy" id="buy">
+  <div class="wrap">
+    <div class="buy-card reveal">
+      <div>
+        <span class="eyebrow">Get GripXtra</span>
+        <h2>Better grip. <span class="cy">Ship it free.</span></h2>
+        <p>Order today and we ship it to your door at no extra cost anywhere in the US and Canada.</p>
+      </div>
+      <div class="buy-side">
+        <ul class="buy-perks">
+          <li>Free shipping in the US and Canada</li>
+          <li>Secure checkout with Stripe</li>
+          <li>Made in Canada</li>
+        </ul>
+        <a href="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m" class="btn btn-primary" target="_blank" rel="noopener">Buy Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section id="faq" style="padding-top:2rem">
   <div class="wrap">
@@ -429,29 +544,18 @@ footer{background:#02141A;padding:4.5rem 0 2rem;border-top:1px solid rgba(255,25
       <details><summary>Will it leave residue on the court?</summary><p>GripXtra is designed to absorb into the rubber and dry without a sticky film, so it should not leave marks or residue on the floor.</p></details>
       <details><summary>Does it work on every shoe?</summary><p>It is made for rubber outsoles, which most indoor court shoes use. It is not recommended for foam or EVA outsoles.</p></details>
       <details><summary>Will it damage my shoes?</summary><p>Not at all. GripXtra is formulated specifically for athletic shoe rubber and will not damage your shoes.</p></details>
+      <details><summary>Do you offer free shipping?</summary><p>Yes. Shipping is free on all orders to the US and Canada.</p></details>
       <details><summary>Do you offer club or team pricing?</summary><p>Yes. Table tennis clubs, school teams and coaches can contact us for bulk and club pricing.</p></details>
     </div>
   </div>
 </section>
 
 <!-- Footer -->
-<footer>
+<footer class="foot-compact">
   <div class="wrap">
-    <div class="foot">
-      <div>
-        <a href="#top" class="logo"><b>GRIP</b><i>XTRA</i><span class="dot">.</span></a>
-        <p>GripXtra is a sports traction brand helping table tennis players and indoor court athletes maintain grip and move with confidence.</p>
-        <div class="socials">
-          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
-          <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V2c1 3 3 5 6 5"/></svg></a>
-          <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a>
-          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-        </div>
-      </div>
-      <div><h5>Learn</h5><ul><li><a href="#science">How It Works</a></li><li><a href="#how">How To Use</a></li><li><a href="#story">Our Story</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-      <div><h5>Support</h5><ul><li><a href="mailto:hello@gripxtra.com">hello@gripxtra.com</a></li><li><a href="#">Shipping Policy</a></li><li><a href="#">Returns &amp; Refunds</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
-    </div>
-    <div class="copy"><span>© <span id="yr">2026</span> GripXtra. All rights reserved. Toronto, Canada.</span><span>Better Grip. Better Footwork.</span></div>
+    <a href="#top" class="logo" aria-label="GripXtra home"><b>GRIP</b><i>XTRA</i><span class="dot">.</span></a>
+    <span class="foot-copy">© <span id="yr">2026</span> GripXtra. All rights reserved.</span>
+    <a class="foot-ig" href="https://www.instagram.com/gripxtra/" target="_blank" rel="noopener" aria-label="GripXtra on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
   </div>
 </footer>
 
