@@ -97,7 +97,7 @@
       "@type": "OfferShippingDetails",
       "shippingRate": {
        "@type": "MonetaryAmount",
-       "value": 9.5,
+       "value": 6,
        "currency": "USD"
       },
       "shippingDestination": [
@@ -155,7 +155,7 @@
       "@type": "OfferShippingDetails",
       "shippingRate": {
        "@type": "MonetaryAmount",
-       "value": 9.5,
+       "value": 6,
        "currency": "CAD"
       },
       "shippingDestination": [
@@ -323,7 +323,7 @@ img{max-width:100%;display:block}
 
 /* Announcement */
 .announce{background:var(--cyan);color:var(--ink);font-family:'Archivo';font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
-.announce .track{display:inline-block;padding:.55rem 0;animation:marquee 30s linear infinite}
+.announce .track{display:inline-block;padding:.55rem 0;animation:marquee 25s linear infinite}
 .announce span{margin:0 2.2rem}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
@@ -794,6 +794,16 @@ html{scroll-padding-top:80px}
   .faq-wrap .faq details p{padding:0 1rem .95rem;font-size:.9rem}
 }
 @media (max-width:640px){.hero h1 .h1-br{display:none}.hero h1{font-size:clamp(1.7rem,9.2vw,2.6rem);white-space:nowrap}}
+@media (max-width:640px){
+  .announce{font-size:.64rem;letter-spacing:.06em}
+  .announce .track{padding:.38rem 0;animation-duration:20s}
+  .announce span{margin:0 1.2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:0;margin-top:1.3rem;padding:.7rem .2rem;border:1px solid var(--tint-line);background:var(--tint);border-radius:14px}
+  .hero-stats div{text-align:center;padding:0 .3rem}
+  .hero-stats div+div{border-left:1px solid var(--tint-line)}
+  .hero-stats div strong{font-size:1rem;line-height:1.2}
+  .hero-stats div span{display:block;font-size:.58rem;letter-spacing:.04em;line-height:1.3;margin-top:.2rem}
+}
 /* ---------- Pack selector ---------- */
 .pack-select{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:0 0 1.3rem;max-width:460px}
 .pack{position:relative;cursor:pointer;display:block}
@@ -928,14 +938,13 @@ html{scroll-padding-top:80px}
         <span class="price-off">30% OFF</span>
       </div>
       <div class="pack-select" role="radiogroup" aria-label="Choose quantity">
-          <label class="pack"><input type="radio" name="packA" value="1" data-link="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m"><span class="pack-body"><span class="pack-name">1 Bottle</span><span class="pack-price">$27.50 USD</span><span class="pack-sub">$39.50 CAD</span><span class="pack-ship">+ $9.50 shipping</span></span></label>
+          <label class="pack"><input type="radio" name="packA" value="1" data-link="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m"><span class="pack-body"><span class="pack-name">1 Bottle</span><span class="pack-price">$27.50 USD</span><span class="pack-sub">$39.50 CAD</span><span class="pack-ship">+ $6 shipping</span></span></label>
           <label class="pack"><input type="radio" name="packA" value="2" data-link="https://buy.stripe.com/8x26oHckzavD49Vf6KabK0n" checked><span class="pack-body"><span class="pack-tag">Best value</span><span class="pack-name">2-Pack</span><span class="pack-price">$55.00 USD</span><span class="pack-sub">$79.00 CAD</span><span class="pack-ship free">Free shipping</span></span></label>
         </div>
       <div class="hero-ctas">
         <a href="https://buy.stripe.com/8x26oHckzavD49Vf6KabK0n" class="btn btn-dark js-buy" target="_blank" rel="noopener">Buy Now →</a>
         <a href="#how" class="btn btn-ghost">See How It Works</a>
       </div>
-      <div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8F86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Free shipping on orders over $50</div>
       <div class="hero-stats">
         <div><strong>3 Steps</strong><span>Spray. Wait. Play.</span></div>
         <div><strong>Seconds</strong><span>Fast drying</span></div>
@@ -1057,7 +1066,7 @@ html{scroll-padding-top:80px}
           <span class="price-off">30% OFF</span>
         </div>
         <div class="pack-select dark" role="radiogroup" aria-label="Choose quantity">
-          <label class="pack"><input type="radio" name="packB" value="1" data-link="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m"><span class="pack-body"><span class="pack-name">1 Bottle</span><span class="pack-price">$27.50 USD</span><span class="pack-sub">$39.50 CAD</span><span class="pack-ship">+ $9.50 shipping</span></span></label>
+          <label class="pack"><input type="radio" name="packB" value="1" data-link="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m"><span class="pack-body"><span class="pack-name">1 Bottle</span><span class="pack-price">$27.50 USD</span><span class="pack-sub">$39.50 CAD</span><span class="pack-ship">+ $6 shipping</span></span></label>
           <label class="pack"><input type="radio" name="packB" value="2" data-link="https://buy.stripe.com/8x26oHckzavD49Vf6KabK0n" checked><span class="pack-body"><span class="pack-tag">Best value</span><span class="pack-name">2-Pack</span><span class="pack-price">$55.00 USD</span><span class="pack-sub">$79.00 CAD</span><span class="pack-ship free">Free shipping</span></span></label>
         </div>
         <ul class="buy-perks">
