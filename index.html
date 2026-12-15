@@ -82,7 +82,7 @@
     "https://gripxtra.com/gallery-badminton.jpg",
     "https://gripxtra.com/og-image.jpg"
    ],
-   "description": "GripXtra is a traction spray for the rubber outsoles of indoor sports shoes. It restores grip on table tennis, badminton, volleyball and basketball floors, dries in seconds and leaves no sticky residue.",
+   "description": "GripXtra is a traction spray for the rubber outsoles of indoor sports shoes. It restores grip on table tennis, badminton, volleyball and basketball floors, dries in seconds and leaves no sticky residue. It is non-toxic, bio-based and safe for anyone.",
    "offers": [
     {
      "@type": "Offer",
@@ -185,6 +185,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "GripXtra is a traction enhancing spray for the rubber soles of indoor sports shoes. It is designed to improve the interaction between your outsole and indoor sports flooring, so you get better grip and more confident footwork."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is GripXtra safe to use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. GripXtra is non-toxic and bio-based, so it is safe for anyone to use, from juniors to seniors."
      }
     },
     {
@@ -551,6 +559,9 @@ nav{background:var(--ink);color:#fff}
 .badge{border:1px solid var(--line);box-shadow:var(--shadow-md)}
 .ship-note{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font-weight:600;font-size:.92rem;color:var(--t-ink);background:var(--tint);border:1px solid var(--tint-line);padding:.5rem .9rem;border-radius:100px}
 .ship-note svg{flex:0 0 auto}
+.safe-badges{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;margin:.9rem 0 0;padding:0}
+.safe-badges li{display:inline-flex;align-items:center;gap:.4rem;font-weight:600;font-size:.88rem;color:var(--t-ink)}
+@media (max-width:640px){.safe-badges{gap:.4rem .9rem}.safe-badges li{font-size:.82rem}}
 /* sports strip */
 .sports-strip{background:var(--alt);border-block:1px solid var(--line)}
 .sports-strip span{color:var(--t-soft)}
@@ -785,8 +796,8 @@ span.foot-ig:hover svg{stroke:#fff}
 <!-- Announcement bar -->
 <div class="announce" aria-label="Announcements">
   <div class="track">
-    <span>Free shipping in the US and Canada</span><span>★</span><span>Made in Canada with love</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
-    <span>Free shipping in the US and Canada</span><span>★</span><span>Made in Canada with love</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
+    <span>Free shipping in the US and Canada</span><span>★</span><span>Made in Canada</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
+    <span>Free shipping in the US and Canada</span><span>★</span><span>Made in Canada</span><span>★</span><span>Made for indoor sports players</span><span>★</span><span>Supported by professional table tennis, basketball, badminton and volleyball players</span><span>★</span><span>Better Grip. Better Footwork.</span><span>★</span>
   </div>
 </div>
 
@@ -823,10 +834,15 @@ span.foot-ig:hover svg{stroke:#fff}
         <a href="#how" class="btn btn-ghost">See How It Works</a>
       </div>
       <div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8F86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Free shipping in the US and Canada</div>
+      <ul class="safe-badges" aria-label="Product safety">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0A8F86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Non-toxic</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0A8F86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bio-based</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0A8F86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Safe for anyone</li>
+      </ul>
       <div class="hero-stats">
         <div><strong>3 Steps</strong><span>Spray. Wait. Play.</span></div>
         <div><strong>Seconds</strong><span>Fast drying</span></div>
-        <div><strong>Zero</strong><span>Sticky residue</span></div>
+        <div><strong>Non-toxic</strong><span>Bio-based formula</span></div>
       </div>
     </div>
     <div class="hero-visual">
@@ -939,6 +955,7 @@ span.foot-ig:hover svg{stroke:#fff}
           <li>Free shipping in the US and Canada</li>
           <li>Secure checkout with Stripe</li>
           <li>Made in Canada</li>
+          <li>Non-toxic, bio-based, safe for anyone</li>
         </ul>
         <a href="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m" class="btn btn-primary" target="_blank" rel="noopener">Buy Now →</a>
       </div>
@@ -955,6 +972,7 @@ span.foot-ig:hover svg{stroke:#fff}
     </div>
     <div class="faq reveal">
       <details open><summary>What is GripXtra?</summary><p>GripXtra is a traction enhancing spray for the rubber soles of indoor sports shoes. It is designed to improve the interaction between your outsole and indoor sports flooring, so you get better grip and more confident footwork.</p></details>
+      <details><summary>Is GripXtra safe to use?</summary><p>Yes. GripXtra is non-toxic and bio-based, so it is safe for anyone to use, from juniors to seniors.</p></details>
       <details><summary>Is GripXtra a shoe cleaner?</summary><p>No. GripXtra is a performance product, not a general cleaning product. It treats the sole to improve traction rather than simply wiping off dust.</p></details>
       <details><summary>How often should I apply it?</summary><p>Apply before you play. During long sessions or on dusty floors, reapply whenever you notice your traction starting to drop.</p></details>
       <details><summary>Which sports is it for?</summary><p>GripXtra is made for table tennis. It was developed on the table tennis floor to give players better grip and more confident footwork.</p></details>
