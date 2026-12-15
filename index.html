@@ -777,6 +777,10 @@ span.foot-ig:hover svg{stroke:#fff}
 .m-buybar .mb-text strong em{font-style:normal;font-size:.68rem;background:#FF5A5A;color:#fff;padding:.12rem .4rem;border-radius:100px;margin-left:.25rem;vertical-align:middle}
 @media (max-width:640px){.price-now{font-size:1.7rem}.price-box{margin-bottom:1.1rem}}
 
+
+/* compact anchor buttons */
+nav .btn.btn-sm,.m-buybar .btn.btn-sm,.btn-sm{padding:.5rem 1rem;font-size:.74rem;letter-spacing:.06em;border-radius:100px;line-height:1.2;box-shadow:none}
+html{scroll-padding-top:80px}
 /* ---------- Pack selector ---------- */
 .pack-select{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:0 0 1.3rem;max-width:460px}
 .pack{position:relative;cursor:pointer;display:block}
@@ -893,7 +897,7 @@ span.foot-ig:hover svg{stroke:#fff}
       <a href="#story">Our Story</a>
       <a href="#faq">FAQ</a>
     </div>
-    <div class="nav-actions"><a href="https://buy.stripe.com/8x26oHckzavD49Vf6KabK0n" class="btn btn-primary nav-buy js-buy" target="_blank" rel="noopener">Buy Now</a></div>
+    <div class="nav-actions"><a href="#buy" class="btn btn-primary btn-sm nav-buy">Buy Now</a></div>
     <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
   </div>
 </nav>
@@ -1092,7 +1096,7 @@ span.foot-ig:hover svg{stroke:#fff}
   document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 3) * 0.08 + 's'; io.observe(el); });
   document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open')));
 </script>
-<div class="m-buybar" id="mBuyBar"><span class="mb-text"><strong>$27.50 USD <s>$39.50</s> <em>30% off</em></strong>2-Pack ships free</span><a href="https://buy.stripe.com/8x26oHckzavD49Vf6KabK0n" class="btn btn-primary js-buy" target="_blank" rel="noopener">Buy Now</a></div>
+<div class="m-buybar" id="mBuyBar"><span class="mb-text"><strong>$27.50 USD <s>$39.50</s> <em>30% off</em></strong>2-Pack ships free</span><a href="#buy" class="btn btn-primary btn-sm">Buy Now</a></div>
 <script>
   (function(){
     var bar=document.getElementById('mBuyBar'), hero=document.querySelector('.hero-ctas'), buy=document.getElementById('buy');
