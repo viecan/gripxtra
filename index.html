@@ -273,30 +273,6 @@
     },
     {
      "@type": "Question",
-     "name": "Which sports is it for?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "GripXtra is made for table tennis. It was developed on the table tennis floor to give players better grip and more confident footwork."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Will it leave residue on the court?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "GripXtra is designed to absorb into the rubber and dry without a sticky film, so it should not leave marks or residue on the floor."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does it work on every shoe?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It is made for rubber outsoles, which most indoor court shoes use. It is not recommended for foam or EVA outsoles."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Will it damage my shoes?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -305,34 +281,10 @@
     },
     {
      "@type": "Question",
-     "name": "How much does GripXtra cost?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "GripXtra is $27.50 USD (regular $39.50 USD) or $39.50 CAD (regular $56.50 CAD), currently 30% off. The 2-Pack is $55.00 USD or $79.00 CAD with free shipping. A single bottle ships for $9.50."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "How long does one application last?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "One application lasts through a typical training session or match. On very dusty floors, reapply whenever you feel your traction start to drop."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you offer free shipping?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Shipping is free on orders over $50 to the US and Canada, including the 2-Pack. A single bottle ships for $9.50."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you offer club or team pricing?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Table tennis clubs, school teams and coaches can contact us for bulk and club pricing."
      }
     }
    ]
@@ -781,6 +733,66 @@ span.foot-ig:hover svg{stroke:#fff}
 /* compact anchor buttons */
 nav .btn.btn-sm,.m-buybar .btn.btn-sm,.btn-sm{padding:.5rem 1rem;font-size:.74rem;letter-spacing:.06em;border-radius:100px;line-height:1.2;box-shadow:none}
 html{scroll-padding-top:80px}
+/* ---------- How it works (compact) ---------- */
+#science{padding:4.5rem 0}
+.sci-head{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:end;margin-bottom:2rem}
+.sci-head h2{font-size:clamp(1.8rem,3.4vw,2.8rem);font-weight:700;letter-spacing:-.01em;line-height:1.14;margin-top:.6rem;color:var(--t-ink);text-transform:uppercase;font-style:italic}
+.sci-head p{color:var(--t-soft);font-size:1rem;line-height:1.6;margin:0}
+.sci-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.sci-card{display:flex;flex-direction:column;gap:.9rem;padding:1.4rem;border-radius:18px;background:var(--tint);border:1px solid var(--tint-line);transition:border-color .2s,transform .2s}
+.sci-card:hover{border-color:var(--teal);transform:translateY(-3px)}
+.sci-ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--ink);color:var(--cyan);flex:0 0 auto}
+.sci-card h3{font-size:1.05rem;font-weight:700;color:var(--t-ink);margin:0 0 .3rem}
+.sci-card p{font-size:.92rem;line-height:1.5;color:var(--t-soft);margin:0}
+@media (max-width:980px){.sci-head{grid-template-columns:1fr;gap:.8rem}}
+@media (max-width:760px){
+  #science{padding:3rem 0}
+  .sci-head{margin-bottom:1.3rem}
+  .sci-cards{grid-template-columns:1fr;gap:.6rem}
+  .sci-card{flex-direction:row;align-items:center;gap:.9rem;padding:.9rem 1rem;border-radius:14px}
+  .sci-card:hover{transform:none}
+  .sci-ic{width:40px;height:40px;border-radius:11px}
+  .sci-card h3{font-size:.98rem;margin-bottom:.15rem}
+  .sci-card p{font-size:.86rem}
+}
+/* ---------- Story (compact) ---------- */
+#story{padding:4.5rem 0}
+.story-card{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;align-items:center;padding:2.6rem;border-radius:24px;background:var(--tint);border:1px solid var(--tint-line)}
+.story-left h2{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:700;line-height:1.14;letter-spacing:-.01em;text-transform:uppercase;font-style:italic;color:var(--t-ink);margin:.6rem 0 1.4rem}
+.story-person{display:flex;align-items:center;gap:.8rem}
+.story-avatar{width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--cyan);display:grid;place-items:center;font-family:'Archivo';font-weight:800;font-size:.95rem;flex:0 0 auto}
+.story-person strong{display:block;font-size:.98rem;color:var(--t-ink)}
+.story-person small{display:block;font-size:.82rem;color:var(--t-soft)}
+.story-right p{color:var(--t-soft);font-size:1rem;line-height:1.65;margin:0 0 .9rem}
+.story-creds{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin:1.2rem 0 0;padding:0}
+.story-creds li{display:inline-flex;align-items:center;gap:.4rem;font-weight:600;font-size:.88rem;color:var(--t-ink)}
+.story-creds svg{color:#0A8F86}
+/* ---------- FAQ (compact) ---------- */
+#faq{padding:4.5rem 0}
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.4fr;gap:3rem;align-items:start}
+.faq-head{position:sticky;top:100px}
+.faq-head h2{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:700;line-height:1.14;letter-spacing:-.01em;text-transform:uppercase;font-style:italic;color:var(--t-ink);margin:.6rem 0 .8rem}
+.faq-head p{color:var(--t-soft);font-size:.95rem;margin:0}
+.faq-head a{color:#0A8F86;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.faq-wrap .faq{max-width:none;margin:0;display:grid;gap:.6rem}
+.faq-wrap .faq details{border:1px solid var(--line);border-radius:14px;padding:0;background:#fff;transition:border-color .2s}
+.faq-wrap .faq details[open]{border-color:var(--teal);background:var(--tint)}
+.faq-wrap .faq summary{padding:1rem 1.2rem;font-size:1rem;align-items:center}
+.faq-wrap .faq summary::after{font-size:1.3rem}
+.faq-wrap .faq details p{margin:0;padding:0 1.2rem 1.1rem;font-size:.94rem;line-height:1.6}
+@media (max-width:900px){
+  .story-card{grid-template-columns:1fr;gap:1.4rem;padding:1.6rem}
+  .faq-wrap{grid-template-columns:1fr;gap:1.4rem}
+  .faq-head{position:static}
+}
+@media (max-width:640px){
+  #story,#faq{padding:3rem 0}
+  .story-card{padding:1.3rem;border-radius:18px}
+  .story-left h2{margin-bottom:1rem}
+  .story-right p{font-size:.94rem}
+  .faq-wrap .faq summary{padding:.85rem 1rem;font-size:.95rem}
+  .faq-wrap .faq details p{padding:0 1rem .95rem;font-size:.9rem}
+}
 /* ---------- Pack selector ---------- */
 .pack-select{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:0 0 1.3rem;max-width:460px}
 .pack{position:relative;cursor:pointer;display:block}
@@ -968,18 +980,18 @@ html{scroll-padding-top:80px}
 
 <!-- Science -->
 <section class="science" id="science">
-  <div class="wrap sci-grid">
-    <div class="reveal">
-      <span class="eyebrow">How It Works</span>
-      <div class="sec-head" style="margin-bottom:0">
+  <div class="wrap">
+    <div class="sci-head reveal">
+      <div>
+        <span class="eyebrow">How It Works</span>
         <h2>Engineered for the sole, not the floor.</h2>
-        <p>GripXtra is not a cleaner. It is a traction treatment applied to the rubber outsole of your shoe, designed to improve how your sole interacts with indoor sports flooring.</p>
       </div>
-      <div class="pillars">
-        <div class="pillar"><span class="num">01</span><div><h4>Refreshes the rubber</h4><p>Works into the outsole surface to bring back that tacky, responsive feel worn rubber loses over time.</p></div></div>
-        <div class="pillar"><span class="num">02</span><div><h4>Improves shoe to floor contact</h4><p>Helps your sole bite into wood, vinyl and synthetic court surfaces for a more planted base.</p></div></div>
-        <div class="pillar"><span class="num">03</span><div><h4>Dries clean</h4><p>Absorbs and dries quickly with no sticky film, so you leave no marks and the floor stays playable for everyone.</p></div></div>
-      </div>
+      <p>GripXtra is not a cleaner. It is a traction treatment for the rubber outsole of your shoe, made to improve how your sole grips indoor sports flooring.</p>
+    </div>
+    <div class="sci-cards reveal">
+      <div class="sci-card"><span class="sci-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 4v5h-5"/></svg></span><div><h3>Refreshes the rubber</h3><p>Brings back the tacky, responsive feel worn soles lose over time.</p></div></div>
+      <div class="sci-card"><span class="sci-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg></span><div><h3>Better floor contact</h3><p>Helps your sole bite into wood, vinyl and synthetic courts.</p></div></div>
+      <div class="sci-card"><span class="sci-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="m9.5 14 2 2 3.5-3.5"/></svg></span><div><h3>Dries clean</h3><p>Dries in seconds with no sticky film and no marks on the floor.</p></div></div>
     </div>
   </div>
 </section>
@@ -1011,15 +1023,25 @@ html{scroll-padding-top:80px}
 
 <!-- Founder -->
 <section class="founder" id="story">
-  <div class="wrap founder-grid">
-    <div class="reveal">
-      <span class="eyebrow">Our Story</span>
-      <div class="sec-head" style="margin-bottom:0">
+  <div class="wrap">
+    <div class="story-card reveal">
+      <div class="story-left">
+        <span class="eyebrow">Our Story</span>
         <h2>Built by a player. Formulated by a chemist.</h2>
+        <div class="story-person">
+          <span class="story-avatar" aria-hidden="true">JL</span>
+          <span><strong>Joaquin Lopez</strong><small>Founder, Certified Chemical Engineer</small></span>
+        </div>
       </div>
-      <p style="margin-top:1.6rem">GripXtra was developed by Joaquin Lopez, a lifelong indoor sports lover and a certified chemical engineer in Canada. After years of losing traction on dusty courts and worn soles, he set out to solve the problem the way an engineer would: by studying how rubber outsoles interact with indoor sports flooring.</p>
-      <p>The result is GripXtra, a performance traction formula designed by someone who plays the game and understands the chemistry behind it.</p>
-      <div class="creds"><span>Certified Chemical Engineer</span><span>Indoor Sports Lover</span><span>Developed in Canada</span></div>
+      <div class="story-right">
+        <p>Joaquin is a lifelong indoor sports player and a certified chemical engineer in Canada. After years of slipping on dusty courts and worn soles, he studied how rubber outsoles grip indoor flooring and built a formula to fix it.</p>
+        <p>The result is GripXtra: a traction spray made by someone who plays the game and understands the chemistry behind it.</p>
+        <ul class="story-creds">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Certified Chemical Engineer</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Indoor sports player</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Developed in Canada</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -1058,25 +1080,20 @@ html{scroll-padding-top:80px}
 </section>
 
 <!-- FAQ -->
-<section id="faq" style="padding-top:2rem">
-  <div class="wrap">
-    <div class="sec-head center reveal" style="text-align:center">
+<section id="faq">
+  <div class="wrap faq-wrap">
+    <div class="faq-head reveal">
       <span class="eyebrow">FAQ</span>
       <h2>Questions? Answered.</h2>
+      <p>Still have a question? Message us on <a href="https://www.instagram.com/gripxtra/" target="_blank" rel="noopener">Instagram</a>.</p>
     </div>
     <div class="faq reveal">
-      <details open><summary>What is GripXtra?</summary><p>GripXtra is a traction enhancing spray for the rubber soles of indoor sports shoes. It is designed to improve the interaction between your outsole and indoor sports flooring, so you get better grip and more confident footwork.</p></details>
+      <details><summary>What is GripXtra?</summary><p>GripXtra is a traction enhancing spray for the rubber soles of indoor sports shoes. It is designed to improve the interaction between your outsole and indoor sports flooring, so you get better grip and more confident footwork.</p></details>
       <details><summary>Is GripXtra safe to use?</summary><p>Yes. GripXtra is non-toxic and bio-based, so it is safe for anyone to use, from juniors to seniors.</p></details>
       <details><summary>Is GripXtra a shoe cleaner?</summary><p>No. GripXtra is a performance product, not a general cleaning product. It treats the sole to improve traction rather than simply wiping off dust.</p></details>
       <details><summary>How often should I apply it?</summary><p>Apply before you play. During long sessions or on dusty floors, reapply whenever you notice your traction starting to drop.</p></details>
-      <details><summary>Which sports is it for?</summary><p>GripXtra is made for table tennis. It was developed on the table tennis floor to give players better grip and more confident footwork.</p></details>
-      <details><summary>Will it leave residue on the court?</summary><p>GripXtra is designed to absorb into the rubber and dry without a sticky film, so it should not leave marks or residue on the floor.</p></details>
-      <details><summary>Does it work on every shoe?</summary><p>It is made for rubber outsoles, which most indoor court shoes use. It is not recommended for foam or EVA outsoles.</p></details>
       <details><summary>Will it damage my shoes?</summary><p>Not at all. GripXtra is formulated specifically for athletic shoe rubber and will not damage your shoes.</p></details>
-      <details><summary>How much does GripXtra cost?</summary><p>GripXtra is $27.50 USD (regular $39.50 USD) or $39.50 CAD (regular $56.50 CAD), currently 30% off. The 2-Pack is $55.00 USD or $79.00 CAD with free shipping. A single bottle ships for $9.50.</p></details>
       <details><summary>How long does one application last?</summary><p>One application lasts through a typical training session or match. On very dusty floors, reapply whenever you feel your traction start to drop.</p></details>
-      <details><summary>Do you offer free shipping?</summary><p>Yes. Shipping is free on orders over $50 to the US and Canada, including the 2-Pack. A single bottle ships for $9.50.</p></details>
-      <details><summary>Do you offer club or team pricing?</summary><p>Yes. Table tennis clubs, school teams and coaches can contact us for bulk and club pricing.</p></details>
     </div>
   </div>
 </section>
