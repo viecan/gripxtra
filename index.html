@@ -793,6 +793,7 @@ html{scroll-padding-top:80px}
   .faq-wrap .faq summary{padding:.85rem 1rem;font-size:.95rem}
   .faq-wrap .faq details p{padding:0 1rem .95rem;font-size:.9rem}
 }
+@media (max-width:640px){.hero h1 .h1-br{display:none}.hero h1{font-size:clamp(1.7rem,9.2vw,2.6rem);white-space:nowrap}}
 /* ---------- Pack selector ---------- */
 .pack-select{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:0 0 1.3rem;max-width:460px}
 .pack{position:relative;cursor:pointer;display:block}
@@ -806,7 +807,7 @@ html{scroll-padding-top:80px}
 .pack-sub{font-size:.78rem;color:var(--t-soft)}
 .pack-ship{margin-top:.3rem;font-size:.8rem;font-weight:600;color:var(--t-soft)}
 .pack-ship.free{color:#0A8F86}
-.pack-tag{position:absolute;top:-.6rem;right:.7rem;background:#FF5A5A;color:#fff;font-family:'Archivo';font-weight:800;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .5rem;border-radius:100px}
+.pack-tag{position:absolute;top:-.6rem;right:.7rem;background:linear-gradient(135deg,#F7D774,#E0A82E);color:#3A2A05;box-shadow:0 2px 8px -2px rgba(176,124,16,.5);font-family:'Archivo';font-weight:800;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .5rem;border-radius:100px}
 .pack-select.dark{margin:.6rem 0 1.1rem;max-width:none}
 .pack-select.dark .pack-body{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.18)}
 .pack-select.dark .pack-name,.pack-select.dark .pack-price{color:#fff}
@@ -919,13 +920,12 @@ html{scroll-padding-top:80px}
   <div class="wrap">
     <div>
       <span class="eyebrow">Shoe Grip Spray for Indoor Sports</span>
-      <h1>Own <span class="cy">Every</span><br><span class="outline">Move.</span></h1>
+      <h1>Own <span class="cy">Every</span><br class="h1-br"> <span class="outline">Move.</span></h1>
       <p class="lead">GripXtra is a performance traction spray designed to restore grip between rubber soles and indoor sports flooring. It helps prevent slipping, improve speed and agility, and enable faster changes of direction, giving you the confidence to move at your best.</p>
       <div class="price-box">
         <span class="price-now">$27.50 <small>USD</small></span>
         <span class="price-was">$39.50 USD</span>
         <span class="price-off">30% OFF</span>
-        <span class="price-usd">$39.50 CAD <s>$56.50 CAD</s></span>
       </div>
       <div class="pack-select" role="radiogroup" aria-label="Choose quantity">
           <label class="pack"><input type="radio" name="packA" value="1" data-link="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m"><span class="pack-body"><span class="pack-name">1 Bottle</span><span class="pack-price">$27.50 USD</span><span class="pack-sub">$39.50 CAD</span><span class="pack-ship">+ $9.50 shipping</span></span></label>
@@ -1060,7 +1060,6 @@ html{scroll-padding-top:80px}
           <span class="price-now">$27.50 <small>USD</small></span>
           <span class="price-was">$39.50 USD</span>
           <span class="price-off">30% OFF</span>
-          <span class="price-usd">$39.50 CAD <s>$56.50 CAD</s></span>
         </div>
         <div class="pack-select dark" role="radiogroup" aria-label="Choose quantity">
           <label class="pack"><input type="radio" name="packB" value="1" data-link="https://buy.stripe.com/5kQcN5doD9rzgWHf6KabK0m"><span class="pack-body"><span class="pack-name">1 Bottle</span><span class="pack-price">$27.50 USD</span><span class="pack-sub">$39.50 CAD</span><span class="pack-ship">+ $9.50 shipping</span></span></label>
